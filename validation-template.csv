@@ -1,0 +1,6 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,"reset=0, enable=1, input_a=1, input_b=1 gives output 1",output 1,PASS,validation-log.txt line V01; truth-table.csv row T08
+T02,Missing or empty input,input_a left empty is rejected with an error; no default value substituted,ValueError: missing value for input_a,PASS,validation-log.txt line V02
+T03,Constraint violation,input_a=2 (not 0 or 1) is rejected with an error,ValueError: input_a=2 is not 0 or 1,PASS,validation-log.txt line V03
+T04,Reset priority (extra),"reset=1 with enable=1, input_a=1, input_b=1 gives output 0",output 0,PASS,validation-log.txt line V04; truth-table.csv row T16
+T05,Full 16-row truth table (extra),computed_output equals expected_output for all 16 rows,"16 rows checked, 0 mismatches",PASS,validation-log.txt line 1; truth-table.csv match column

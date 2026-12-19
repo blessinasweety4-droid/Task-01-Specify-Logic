@@ -1,0 +1,5 @@
+Full truth table: 16 rows checked, 0 mismatches
+V01 normal T08 (0,1,1,1) -> observed 1
+V02 missing input_a -> observed ValueError: missing value for input_a
+V03 input_a=2 -> observed ValueError: input_a=2 is not 0 or 1
+V04 reset priority T16 (1,1,1,1) -> observed 0
